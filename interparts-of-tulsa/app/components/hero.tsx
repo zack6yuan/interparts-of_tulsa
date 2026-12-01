@@ -31,7 +31,7 @@ export default function Hero() {
         <div className="flex flex-col items-center md:items-start text-center md:text-left font-bebas max-w-4xl tracking-wide leading-tight md:leading-[0.95]">
           
           {/* Fluid size on phones so each heading fits on one line instead of orphaning words */}
-          <h1 className="text-[clamp(2.5rem,13vw,4.5rem)] sm:text-7xl lg:text-8xl xl:text-9xl w-full text-balance">
+          <h1 className="text-[min(13vw,4.5rem)] sm:text-[min(10vw,4.5rem)] lg:text-8xl xl:text-9xl w-full text-balance">
             <GradientText 
               text="Fast, Honest Work" 
               gradient={goldGradient}
@@ -40,7 +40,7 @@ export default function Hero() {
             />
           </h1>
 
-          <h2 className="text-[clamp(2.5rem,13vw,4.5rem)] sm:text-7xl xl:text-8xl text-white mt-1 sm:mt-2 w-full text-balance">
+          <h2 className="text-[min(13vw,4.5rem)] sm:text-[min(10vw,4.5rem)] xl:text-8xl text-white mt-1 sm:mt-2 w-full text-balance">
             RIGHT ON <span className="whitespace-nowrap">ROUTE 66.</span>
           </h2>
           
@@ -51,17 +51,17 @@ export default function Hero() {
         </div>
         
         {/* CTA Interactive Action Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 mt-10 w-full sm:w-auto max-w-md sm:max-w-none mx-auto md:mx-0">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:justify-center md:justify-start gap-4 sm:gap-5 mt-10 w-full sm:w-auto max-w-md sm:max-w-none mx-auto md:mx-0">
           <button 
             onClick={() => handleScroll('services')} 
-            className="flex items-center justify-center gap-4 bg-gold px-6 sm:px-8 py-3.5 sm:py-4 text-navy font-bold rounded-sm uppercase text-lg sm:text-xl transition-all duration-200 hover:bg-yellow-500 active:scale-[0.98] shadow-md group w-full sm:w-auto cursor-pointer"
+            className="flex items-center justify-center gap-4 bg-gold px-6 sm:px-8 py-3.5 sm:py-4 text-navy font-bold rounded-sm uppercase whitespace-nowrap text-lg sm:text-xl transition-all duration-200 hover:bg-yellow-500 active:scale-[0.98] shadow-md group w-full sm:w-auto cursor-pointer"
           >
             <Wrench size={22} strokeWidth={2} className="stroke-navy fill-navy transition-transform duration-300 group-hover:rotate-45" />
             View Services
           </button>
           <button 
             onClick={() => handleScroll('contact')} 
-            className="flex items-center justify-center gap-4 bg-transparent px-6 sm:px-8 py-3.5 sm:py-4 text-white border-2 border-white font-bold rounded-sm uppercase text-lg sm:text-xl transition-all duration-300 hover:bg-white hover:text-navy active:scale-[0.98] w-full sm:w-auto cursor-pointer"
+            className="flex items-center justify-center gap-4 bg-transparent px-6 sm:px-8 py-3.5 sm:py-4 text-white border-2 border-white font-bold rounded-sm uppercase whitespace-nowrap text-lg sm:text-xl transition-all duration-300 hover:bg-white hover:text-navy active:scale-[0.98] w-full sm:w-auto cursor-pointer"
           >
             <CircleDollarSign size={22} strokeWidth={2} className="stroke-current" />
             Get a Quote
