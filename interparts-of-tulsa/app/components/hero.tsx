@@ -31,7 +31,7 @@ export default function Hero() {
         <div className="flex flex-col items-center md:items-start text-center md:text-left font-bebas max-w-4xl tracking-wide leading-tight md:leading-[0.95]">
           
           {/* Fluid size on phones so each heading fits on one line instead of orphaning words */}
-          <h1 className="text-[clamp(2.5rem,13vw,4.5rem)] sm:text-7xl lg:text-8xl xl:text-9xl w-full text-balance">
+          <h1 className="text-[min(13vw,4.5rem)] sm:text-7xl lg:text-8xl xl:text-9xl w-full text-balance">
             <GradientText 
               text="Fast, Honest Work" 
               gradient={goldGradient}
@@ -40,7 +40,7 @@ export default function Hero() {
             />
           </h1>
 
-          <h2 className="text-[clamp(2.5rem,13vw,4.5rem)] sm:text-7xl xl:text-8xl text-white mt-1 sm:mt-2 w-full text-balance">
+          <h2 className="text-[min(13vw,4.5rem)] sm:text-7xl xl:text-8xl text-white mt-1 sm:mt-2 w-full text-balance">
             RIGHT ON <span className="whitespace-nowrap">ROUTE 66.</span>
           </h2>
           
